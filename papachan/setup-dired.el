@@ -122,8 +122,8 @@ END as an ending point."
   ;; --group-directories-first needs GNU ls; on Windows dired falls back to
   ;; ls-lisp, where (setq ls-lisp-dirs-first t) is the equivalent.
   :config
-  (add-hook 'dired-mode-hook #'expui-icons-dired-mode)
   (setq dired-dwim-target t)
+  (add-hook 'dired-mode-hook #'expui-icons-dired-mode)
   ;; `a' (dired-find-alternate-file) is disabled by default -- it's easy to
   ;; hit by accident and replaces the current Dired buffer with the file.
   (put 'dired-find-alternate-file 'disabled nil)

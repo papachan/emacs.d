@@ -14,6 +14,7 @@
 ;; to ensure files have no trailing whitespace
 (add-hook 'before-save-hook 'delete-trailing-whitespace)
 
+(setq delete-by-moving-to-trash t)
 
 (setq ring-bell-function 'ignore)
 
