@@ -35,6 +35,7 @@
 (global-set-key (kbd "C-x j") 'json-pretty-print-buffer)
 (global-set-key (kbd "C-c w") 'select-whole-line)
 (global-set-key (kbd "C-c o") 'insert-a-blank-line)
+(global-set-key (kbd "C-c b") 'mode-line-other-buffer)
 (global-set-key (kbd "C-x c d") 'current-directory)
 (global-set-key (kbd "C-x C-c") 'quit-emacs)
 (global-set-key (kbd "C-c f") 'reopen-last-closed-file)
