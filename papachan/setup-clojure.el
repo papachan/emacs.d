@@ -6,6 +6,14 @@
 
 (use-package flycheck-clj-kondo :ensure t)
 
+(defun clojure-open-project-deps-edn ()
+  "Find and open deps.edn from the current project root."
+  (interactive)
+  (let ((root (locate-dominating-file default-directory "deps.edn")))
+    (if root
+        (find-file (expand-file-name "deps.edn" root))
+      (message "No deps.edn found in project"))))
+
 (defun clojure-remove-blank-lines-in-form ()
   "Remove blank lines inside the top-level form at point.
 Blank lines inside string literals are left alone."
@@ -75,7 +83,6 @@ Nothing is added to the kill ring."
 (use-package clojurescript-mode
   :hook ((clojurescript-mode . paredit-mode)
          (clojurescript-mode . company-mode)))
-;; (clojurescript-mode . (lambda () (auto-complete-mode -1)))
 
 (use-package clj-refactor
   :ensure t

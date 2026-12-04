@@ -657,14 +657,6 @@ navigate back to the symbol that was highlighted."
       (insert output)
       (message "Buffer formatted with jet"))))
 
-(defun open-project-deps-edn ()
-  "Find and open deps.edn from the current project root."
-  (interactive)
-  (let ((root (locate-dominating-file default-directory "deps.edn")))
-    (if root
-        (find-file (expand-file-name "deps.edn" root))
-      (message "No deps.edn found in project"))))
-
 (defun toggle-boolean ()
   "Toggle the boolean value (true/false) under the cursor."
   (interactive)

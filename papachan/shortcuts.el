@@ -22,6 +22,8 @@
 (global-set-key (kbd "C-c <deletechar>") 'fixup-whitespace)
 (global-set-key (kbd "C-c w") 'select-whole-line)
 (global-set-key (kbd "C-x k") 'kill-current-buffer)
+;; toggle between the current and the previous buffer; press again to go back
+(global-set-key (kbd "C-c b") 'mode-line-other-buffer)
 ;; (global-set-key (kbd "C-c C-o") 'delete-trailing-whitespace)
 (global-set-key (kbd "C-c o") 'insert-a-blank-line)
 (global-set-key (kbd "C-x C-c") 'quit-emacs)
@@ -35,6 +37,7 @@
 ;; (global-set-key (kbd "RET") 'newline-and-indent)
 ;; new line alias
 (global-set-key (kbd "C-c y") "\C-a\C- \C-n\M-w\C-y")
+(global-set-key (kbd "C-c C-y") 'copy-region-from-left-window-to-point)
 (global-set-key (kbd "C-c -") 'buffer/clear)
 ;; Dired
 (global-set-key (kbd "C-x c d") 'current-directory)
@@ -44,13 +47,12 @@
 (global-set-key (kbd "C-c a") 'increment-number-at-point)
 (global-set-key (kbd "C-c x") 'my-decrement-number-at-point)
 (global-set-key (kbd "C-c f") 'reopen-last-closed-file)
-(global-set-key (kbd "C-x p E") 'open-project-deps-edn)
+(global-set-key (kbd "C-x p E") 'clojure-open-project-deps-edn)
 ;; delete N chars forward, prompting for N when no prefix arg is given;
 ;; You can add N as a prefix as this: c-u 8 C-c z
 (global-set-key (kbd "C-c z") 'delete-chars-forward)
 (global-set-key (kbd "C-'") 'toggle-quotes)
 (global-set-key (kbd "C-x g") 'simple-toggle-highlight-symbol-at-point)
-(global-set-key (kbd "C-c C-y") 'copy-region-from-left-window-to-point)
 (global-set-key (kbd "M-g h") 'insert-gitconfig-template)
 
 (provide 'shortcuts)

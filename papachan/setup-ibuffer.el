@@ -6,6 +6,8 @@
 (setq ibuffer-saved-filter-groups
       '(("default"
          ("Org" (mode . org-mode))
+         ("Eshell" (or (name . "\*shell\*")
+                       (mode . eshell-mode)))
          ("Magit" (or (mode . magit-mode)
                       (mode . magit-status-mode)
                       (mode . magit-log-mode)
@@ -18,8 +20,6 @@
                              (filename . ".emacs.d/.*.el$")))
          ("term" (name . "\*ansi-term-*\*"))
          ("Bash" (mode . sh-mode))
-         ("Eshell" (or (name . "\*shell\*")
-                       (mode . eshell-mode)))
          ("C#"
           (or (filename . ".*\.cs$")
               (filename . ".*\.csproj$")
