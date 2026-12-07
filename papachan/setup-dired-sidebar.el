@@ -5,7 +5,7 @@
 
 (use-package expui-icons
   :vc (:url "https://github.com/papachan/expui-icons.git"
-       :rev "0f824e18bb023193d2ee8d0579b55f99117c266d"))
+       :rev "bf3074662e3171f09c48d3ce5f60b54774baf955"))
 
 (use-package dired-sidebar
   :ensure t
