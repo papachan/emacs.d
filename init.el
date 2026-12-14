@@ -15,7 +15,7 @@
 (setq package-native-compile t)
 
 (require 'package)
-(dolist (source ' (("gnu" . "https://raw.githubusercontent.com/d12frosted/elpa-mirror/master/gnu/")
+(dolist (source ' (("gnu" . "http://elpa.gnu.org/packages/")
                    ("melpa" . "https://melpa.org/packages/")
                    ("melpa-stable" . "http://stable.melpa.org/packages/")))
   (add-to-list 'package-archives source t))
@@ -54,7 +54,6 @@
                                 functions
                                 ido-snippet
                                 setup-cider
-                                ;; setup-chatgpt
                                 setup-clojure
                                 setup-company
                                 setup-dired-sidebar

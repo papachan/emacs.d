@@ -1,4 +1,4 @@
-;;; init-flycheck.el --- On-the-fly syntax checking.  -*- lexical-binding: t; -*-
+;;; setup-flycheck.el --- On-the-fly syntax checking.  -*- lexical-binding: nil; -*-
 ;;; Commentary:
 ;;
 
@@ -13,5 +13,5 @@
   (web-mode              . flycheck-mode)
   (markdown-mode         . flycheck-mode))
 
-(provide 'init-flycheck)
-;;; init-flycheck.el ends here
+(provide 'setup-flycheck)
+;;; setup-flycheck.el ends here
