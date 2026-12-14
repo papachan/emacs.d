@@ -29,6 +29,16 @@
 ;; faster display of long lines
 (setq bidi-inhibit-bpa t)
 
+;; Opening the GUI after a terminal session (emacs -nw) saved the desktop fails
+;; with "Wrong type argument: number-or-marker-p, (+ -9)": Emacs adds a small
+;; offset (DX DY) to the frame position, which on Windows is the list (+ -9)
+;; for a maximized frame. Drop these two optional arguments.
+(defun papachan/frameset-drop-tty-offset (args)
+  "Remove DX and DY from ARGS of `frameset--restore-frame'."
+  (take 4 args))
+(advice-add 'frameset--restore-frame :filter-args
+            #'papachan/frameset-drop-tty-offset)
+
 (if (fboundp 'desktop-save-mode)
     (desktop-save-mode 1))
 
