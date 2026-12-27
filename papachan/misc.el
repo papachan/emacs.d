@@ -16,6 +16,10 @@
 
 (setq delete-by-moving-to-trash t)
 
+(prefer-coding-system 'utf-8-unix)
+
+(setq-default buffer-file-coding-system 'utf-8-unix)
+
 (setq ring-bell-function 'ignore)
 
 ;; Faster process I/O (LSP, grep, git...)
