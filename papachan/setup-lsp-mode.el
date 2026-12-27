@@ -1,4 +1,4 @@
-;;; setup-lsp-mode.el --- -*- lexical-binding: t -*-
+;;; setup-lsp-mode.el --- -*- lexical-binding: nil; -*-
 ;;; Commentary:
 ;;; Code:
 
@@ -21,7 +21,6 @@
         lsp-ui-sideline-show-flycheck t
         lsp-ui-flycheck-live-reporting t
         lsp-highlight-symbol-at-point t
-        company-minimum-prefix-length 1
         ;; lsp-enable-completion-at-point nil ; uncomment to use cider completion instead of lsp
         lsp-enable-indentation nil)
   ;; (setq lsp-print-io t)

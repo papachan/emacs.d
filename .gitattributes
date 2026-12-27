@@ -1,0 +1,11 @@
+# Store and check out every text file with LF, whatever core.autocrlf says.
+* text=auto eol=lf
+
+# Never touch binary files.
+*.png binary
+*.jpg binary
+*.gif binary
+*.ico binary
+*.svg text eol=lf
+*.eln binary
+*.elc binary

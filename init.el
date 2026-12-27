@@ -40,6 +40,7 @@
                                 appearance
                                 functions
                                 init-org
+                                setup-company
                                 setup-cider
                                 setup-clojure
                                 ;; setup-chatgpt

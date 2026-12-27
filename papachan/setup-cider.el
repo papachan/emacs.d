@@ -2,8 +2,6 @@
 ;;; Commentary:
 ;;; Clojure IDE and REPL for Emacs
 ;;; Code:
-(require 'company)
-
 (defun clerk-show ()
   (interactive)
   (when-let*
@@ -74,22 +72,6 @@
    (cider-repl-mode . (lambda ()
                          (cider-repl-toggle-pretty-printing)
                          (tab-line-mode -1)))))
-
-;; (use-package flycheck-clj-kondo
-;;   :ensure t)
-
-;; (use-package clj-refactor
-;;   :ensure t
-;;   :hook (clojure-mode . clj-refactor-mode)
-;;   :init
-;;   (setq cljr-suppress-middleware-warnings t)
-;;   (setq cljr-warn-on-eval nil)
-;;   (setq cljr-eagerly-build-asts-on-startup nil)
-;;   :config
-;;   (add-hook 'clojure-mode-hook (lambda ()
-;;                                  (clj-refactor-mode 1)
-;;                                  (yas-minor-mode 1)
-;;                                  (cljr-add-keybindings-with-prefix "C-c C-m"))))
 
 (provide 'setup-cider)
 ;;; setup-cider.el ends here
